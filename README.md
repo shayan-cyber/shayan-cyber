@@ -17,10 +17,3 @@
   <a href="https://github.com/shayan-cyber/react-ola-maps-wrapper"><img src="assets/maps.svg" width="270" alt="React wrapper for Ola Maps"></a>
   <a href="https://github.com/shayan-cyber/DotSlashProj"><img src="assets/code.svg" width="270" alt="CodeTogether: collaborative coding rooms"></a>
 </p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shayan-cyber/shayan-cyber/output/snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/shayan-cyber/shayan-cyber/output/snake.svg" width="100%" alt="A snake eating my GitHub contributions">
-  </picture>
-</p>
