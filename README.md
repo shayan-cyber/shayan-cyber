@@ -1,26 +1,50 @@
 <p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="Terminal: Shayan Debroy, Software Engineer at BrowserStack. Playwright on iOS, distributed systems and infrastructure, agents and MCP servers for developer tooling.">
+  <img src="assets/terminal.svg" width="100%" alt="Terminal: Shayan Debroy, Software Engineer at BrowserStack. Distributed systems and infrastructure, agents and MCP servers for developer tooling, backend and full-stack development.">
 </p>
 
 <p align="center">
-  <a href="https://shayandebroy.in/">Website</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/shayan-debroy/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://floodsafegis-bghb.vercel.app/">FloodSafeGIS</a> &nbsp;·&nbsp;
-  <a href="https://www.npmjs.com/package/react-ola-maps-wrapper">React Ola Maps</a> &nbsp;·&nbsp;
-  <a href="https://github.com/shayan-cyber/DotSlashProj">CodeTogether</a>
+  <a href="https://shayandebroy.in/"><img src="assets/btn-website.svg" width="150" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/shayan-debroy/"><img src="assets/btn-linkedin.svg" width="150" alt="LinkedIn"></a>
+  <a href="https://www.npmjs.com/package/react-ola-maps-wrapper"><img src="assets/btn-npm.svg" width="150" alt="npm"></a>
 </p>
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="28" alt="TypeScript" title="TypeScript">&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="28" alt="Python" title="Python">&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="28" alt="Java" title="Java">&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ruby/ruby-original.svg" height="28" alt="Ruby" title="Ruby">&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rails/rails-plain.svg" height="28" alt="Rails" title="Rails">&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="28" alt="React" title="React">&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="28" alt="Node.js" title="Node.js">&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="28" alt="Spring" title="Spring">&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="28" alt="PostgreSQL" title="PostgreSQL">&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="28" alt="Redis" title="Redis">&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="28" alt="Docker" title="Docker">&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg" height="28" alt="Kubernetes" title="Kubernetes">&nbsp;&nbsp;
+  <img src="assets/stack.svg" width="100%" alt="Tech I use: TypeScript, Python, Java, Ruby on Rails, React, Node.js, Spring, Django, PostgreSQL, MongoDB, Redis, Docker, Kubernetes, Prometheus, Grafana, Nginx, Azure">
 </p>
+
+<p align="center">
+  <img src="assets/hackathons.svg" width="400" alt="Winner, Smart India Hackathon 2023. Finalist, Dark Patterns Buster Hackathon. Top 10 of 250+, DotSlash Hackathon.">
+  <img src="assets/languages.svg" width="400" alt="Programming languages across my public repos: JavaScript 17, Python 11, TypeScript 5, C++ 1">
+</p>
+
+<details>
+<summary><code><b>$ cat about.txt</b></code> &nbsp;who I am</summary>
+<br>
+
+I studied electronics at NIT Silchar and ended up writing software. I interned at Knackit and Atlassian, and now I work at BrowserStack.
+
+</details>
+
+<details>
+<summary><code><b>$ cat now.txt</b></code> &nbsp;what I am into these days</summary>
+<br>
+
+AI agents, MCP servers, and keeping distributed systems boring.
+
+</details>
+
+<details>
+<summary><code><b>$ cat tools.txt</b></code> &nbsp;what I open every day</summary>
+<br>
+
+Claude Code, Codex, VS Code, IntelliJ IDEA and Chrome DevTools.
+
+</details>
+
+<details>
+<summary><code><b>$ ls projects/</b></code> &nbsp;things I have built</summary>
+<br>
+
+[FloodSafeGIS](https://floodsafegis-bghb.vercel.app/) · [React Ola Maps](https://github.com/shayan-cyber/react-ola-maps-wrapper) · [CodeTogether](https://github.com/shayan-cyber/DotSlashProj) · [inference-gateway](https://github.com/shayan-cyber/inference-gateway) · [FrostyMail](https://github.com/shayan-cyber/FrostyMail)
+
+</details>
