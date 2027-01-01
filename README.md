@@ -13,6 +13,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/levels.svg" width="100%" alt="Work experience. Knackit, Software Engineer Intern, Mar 2022 to Aug 2022. Atlassian, Software Engineer Intern, May 2023 to July 2023. BrowserStack, Software Engineer, Sept 2024 to present.">
+</p>
+
+<p align="center">
   <img src="assets/hackathons.svg" width="400" alt="Winner, Smart India Hackathon 2023. Finalist, Dark Patterns Buster Hackathon. Top 10 of 250+, DotSlash Hackathon.">
   <img src="assets/languages.svg" width="400" alt="Programming languages across my public repos: JavaScript 17, Python 11, TypeScript 5, C++ 1">
 </p>
