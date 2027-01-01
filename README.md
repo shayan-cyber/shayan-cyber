@@ -1,78 +1,40 @@
-<h2 align="left">Hi 👋! My name is Shayan and I'm a Fullstack developer, from India</h2>
+# Shayan Debroy
 
-###
+**Software Engineer at [BrowserStack](https://www.browserstack.com)**, working on browser automation, distributed systems and AI developer tooling.
 
-<div align="center">
-  <img height="200" src="https://shayan-debroy.vercel.app/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fbanner_desktop.f0f5eea8.png&w=750&q=75"  />
-</div>
+[Website](https://shayandebroy.in/) · [LinkedIn](https://www.linkedin.com/in/shayan-debroy/) · [npm package](https://www.npmjs.com/package/react-ola-maps-wrapper)
 
-###
+## What I work on
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=shayan-cyber&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph" /> <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=shayan-cyber&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
+- **Browser automation:** built [Playwright on iOS](https://www.browserstack.com/docs/automate/playwright/playwright-ios) support from scratch, including the Node.js proxy layer that translates the Playwright protocol for real iOS devices. Also delivered Firefox on Android support for Appium sessions.
+- **Infrastructure:** set up a new data center region end to end, moved production onto it with zero downtime, and look after its reliability with Prometheus, Grafana and distributed tracing.
+- **AI tooling:** build agents, MCP servers and CLI tools that automate release and support work. One of them cut Cypress version-support turnaround from 30 days to under 7.
 
-###
+## Experience
 
-<br clear="both">
+| Company | Role | Period |
+| --- | --- | --- |
+| BrowserStack | Software Engineer | Sept 2024 – Present |
+| Atlassian | Software Engineer Intern | May 2023 – July 2023 |
+| Knackit | Software Engineer Intern | Mar 2022 – Aug 2022 |
 
-<div align="center">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-</div>
+## Selected projects
 
-###
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [FloodSafeGIS](https://floodsafegis-bghb.vercel.app/) ([code](https://github.com/Agneeshz/floodsafegis)) | Predicts flood inundation and shows it on a live map. Winner, Smart India Hackathon 2023. | Django, Next.js, PostgreSQL, Kafka |
+| [React Ola Maps Wrapper](https://github.com/shayan-cyber/react-ola-maps-wrapper) | React components for Ola Maps, published on npm with TypeScript types. | React, TypeScript |
+| [CodeTogether](https://github.com/shayan-cyber/DotSlashProj) | Collaborative coding rooms with synchronized editing and voice calls. Top 10 of 250+ teams, DotSlash Hackathon. | Next.js, Node.js, Socket.IO, WebRTC |
 
-<br clear="both">
+## Technical skills
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="30" alt="django logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="30" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white&style=for-the-badge" height="30" alt="prisma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="30" alt="spring logo"  />
-</div>
+| Area | Tools |
+| --- | --- |
+| Languages | Ruby, Java, Python, JavaScript, TypeScript, C++, SQL |
+| Frameworks | Ruby on Rails, Spring Boot, Django REST Framework, React, Next.js, Node.js |
+| Data and messaging | PostgreSQL, MySQL, MongoDB, Redis, DynamoDB, Kafka, Amazon SQS |
+| Cloud and infrastructure | AWS, Azure, Docker, Kubernetes, CI/CD, Nginx, Prometheus, Grafana |
 
-###
+## Education
 
-<div align="center">
-  <img height="150" src="https://i.giphy.com/QNFhOolVeCzPQ2Mx85.webp"  />
-</div>
-
-###
-
-<br clear="both">
-
-<div align="center">
-<img src="https://github.com/shayan-cyber/shayan-cyber/blob/output/github-contribution-grid-snake.gif" />
-</div>
-
-<div align="center">
-  <img src="https://profile-counter.glitch.me/shayan-cyber/count.svg?"  />
-</div>
-
-###
-
-
-
-![](./profile-3d-contrib/profile-night-green.svg)
+**National Institute of Technology, Silchar:** B.Tech in Electronics and Communication Engineering, 2020 – 2024
