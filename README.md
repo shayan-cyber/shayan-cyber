@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="Terminal: Shayan Debroy, Software Engineer at BrowserStack. Distributed systems and infrastructure, agents and MCP servers for developer tooling, backend and full-stack development.">
+  <img src="assets/intro.svg" width="100%" alt="Terminal: Shayan Debroy, Software Engineer at BrowserStack. Distributed systems and infrastructure, agents and MCP servers for developer tooling, backend and full-stack development.">
 </p>
 
 <p align="center">
