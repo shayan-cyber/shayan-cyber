@@ -8,18 +8,7 @@
 
 Playwright drives browsers that it ships itself, on a computer. A real iPhone runs Apple's Safari, which doesn't understand Playwright's messages. At BrowserStack I built the piece in the middle: a proxy that translates between the two, so the same test script works on a phone in your hand.
 
-```mermaid
-sequenceDiagram
-    participant T as Your test
-    participant P as Proxy
-    participant S as Safari on a real iPhone
-    T->>P: page.tap("Sign in")
-    Note over P: Translate the Playwright message
-    P->>S: The same action, in terms the phone understands
-    S-->>P: What happened on screen
-    Note over P: Translate the reply back
-    P-->>T: Done, next step
-```
+<img src="assets/playwright.svg" width="100%" alt="A test sends a tap to the proxy, which translates it for Safari on an iPhone and translates the reply back">
 
 The test never knows there is a translator. [Try it from the docs](https://www.browserstack.com/docs/automate/playwright/playwright-ios).
 
@@ -53,10 +42,7 @@ FloodSafeGIS predicts which land floods as a river rises. The maps below are the
 
 **How it works**
 
-```mermaid
-flowchart LR
-    A[Flood data] --> B[Kafka] --> C[(PostgreSQL)] --> D[Flood map in the browser]
-```
+<img src="assets/flood-flow.svg" width="100%" alt="Flood data flows through Kafka and PostgreSQL to the flood map">
 
 The usual way to get these maps is HEC-RAS, a physics simulation that takes time to run. Our model learned to predict the result directly: it agrees with HEC-RAS at an 88% Dice score and runs 95% faster. It won Smart India Hackathon 2023.
 
@@ -70,16 +56,7 @@ The usual way to get these maps is HEC-RAS, a physics simulation that takes time
 
 AI providers cap how many requests you can send per minute. Send too few and you waste capacity you could use. Send too many and you get rejected. This gateway queues the work and sends it right at the limit, even when the limit changes while it's running.
 
-```mermaid
-flowchart LR
-    A[Your app] -->|submit work| B[Queue per model]
-    B --> C{Room under the limit?}
-    C -->|yes| D[AI provider]
-    C -->|not yet| B
-    D -->|failed| E[Wait, then retry]
-    E --> B
-    D -->|done| F[Result]
-```
+<img src="assets/gateway-flow.svg" width="100%" alt="Requests wait in a queue per model, go out when under the limit, and retry if they fail">
 
 In this test I cut the blue model's limit partway through, then restored it. Blue follows its limit down and back up, and orange never notices.
 
@@ -122,7 +99,7 @@ Markers can be your own React components, with popups and dragging.
 
 Share a link, and everyone gets the same editor, a whiteboard, chat and a voice call. I built it with [Apara Biswas](https://github.com/algo-geek) and [Diya Karmakar](https://github.com/diyakarmakar779).
 
-<img src="https://i.imgur.com/2NQ0lFY.png" width="100%" alt="CodeTogether screenshot">
+<img src="https://i.imgur.com/iPhcUOc.png" width="100%" alt="CodeTogether editor with input and output panels">
 
 [Open the app](https://code-together-eight.vercel.app/) · [Code](https://github.com/shayan-cyber/DotSlashProj)
 
